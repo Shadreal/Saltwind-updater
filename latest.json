@@ -1,14 +1,30 @@
 {
- "version": "2.0.1",
+ "version": "2.0.2",
  "packs": {
   "2.0.0": {
-   "sha256": "8cd45140e16c3b681f399f5018063eb2574305e43c9394262bada194d275adfd",
-   "sig": "o3i1XJ2x+05Vy0pqoa9EJemInrV1CDdxQWMkgPc6EELFCn4lSK08MUF6UUrhSxAnqKeMHO5Rkuh/YkJ298u/BLO0WRvzD9nou1tYrBy4adMkdZxNClMe7oDL8r2YgFimA+k+rMzEL5B+pATBG0UB6ZKoHvzN9OCLkO4qcgnDMwKVWY+3K3MnX8APzxOyXHzZasTaMKgavGotXyOjyuTzzc0RgJWgisnf1O3IxfCAbEdxgiIbF2mJ0k0oly7dxaRI+SWH3Zod736Exyba2KotqW8M0wsSmHLABFukxRMfJvaa+tfmfTUrhSQcet3l8K+z414DlqHDFMNpT9VM26Y99g==",
-   "size": 17952,
-   "file": "u-2.0.1-from-2.0.0.bin"
+   "sha256": "87c8d8249fa2b33743bfb99263a9b0901be28cfc2e2cbae36f8002f3094c2dfb",
+   "sig": "hznlixwO5qFP2LA0dmCiXK2prct6C4LpzeeL+l/6U5iC3fWfKCLg2/SWUiDMQz1X4XFqR7Ncfh4h8qBXTVcQ4/O5Q69y6qUBFcvyM4fxUPVD/F6Ttus7ANWR8E+FJ67HKpFwoCEU6ikc8FitjZd50IGBnH0Mm4Sobubnw4vPV8Hndd0VvTPAcOj6T/+0DpnonPLhOD3CbczWEY87G9QHb0XIjViQ/fYcH/D+lnlDELJNqGP7KBAnx08zy4+o7V9eyMwPeTqjModqGGIrVsu9bFx9+jiTI3vqb/nL+F5340xx9o/h7xdegrDKJadlJwKyKLXS8sY5JVuEaj10xOFHpw==",
+   "size": 130512,
+   "file": "u-2.0.2-from-2.0.0.bin"
+  },
+  "2.0.1": {
+   "sha256": "df3d97de6f6353232240a4eb8c811cd9831f4a0cc3e8d9638855ed2977bb2047",
+   "sig": "gdp20TMWJfOI606VDujfyKykOjJm8XcBqwqYP6JpUApnHjtG8Az7qQRSgdNr5Jyi9xtC40ciU5/PmY6kDopElFvB4aPKaTqpaa3YHH7tgweqoLwIxsIc9t7t3u0Lxe66i1Rvu6zrRCWengUoAJFfjPE+mLBF9nfaBaGT5ZceTFB2b55dajIL+n01p9sFsqlKJ+WXAGCEIs1StD0nhFgSQgFE4Bu0+Cx/38hKTwG6/kAvaEHPinB7QealxKyat4xQw70jJtk+8ovfkvusuYxXfkuWq4K4S5VasWrXKNrmoyx47an48+5wMVbGUD9k9AmH0Y0fKW+h3v+LDWW9mDcuwg==",
+   "size": 130512,
+   "file": "u-2.0.2-from-2.0.1.bin"
   }
  },
  "history": [
+  {
+   "version": "2.0.2",
+   "notes": [
+    "Screens fit without scrolling, upright and sideways. Making a hero is one screen now.",
+    "Tap a person, a building, a class, an enemy or a piece of gear to see more about it.",
+    "Long lists like your pack and history turn pages instead of scrolling.",
+    "Journal, Options and the Longship have tabs.",
+    "Checking for updates from Options tells you what it found."
+   ]
+  },
   {
    "version": "2.0.1",
    "notes": [
