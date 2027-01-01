@@ -1,1 +1,27 @@
-{"version": "2.0.0", "packs": {}, "history": []}
+{
+ "version": "2.0.1",
+ "packs": {
+  "2.0.0": {
+   "sha256": "8cd45140e16c3b681f399f5018063eb2574305e43c9394262bada194d275adfd",
+   "sig": "o3i1XJ2x+05Vy0pqoa9EJemInrV1CDdxQWMkgPc6EELFCn4lSK08MUF6UUrhSxAnqKeMHO5Rkuh/YkJ298u/BLO0WRvzD9nou1tYrBy4adMkdZxNClMe7oDL8r2YgFimA+k+rMzEL5B+pATBG0UB6ZKoHvzN9OCLkO4qcgnDMwKVWY+3K3MnX8APzxOyXHzZasTaMKgavGotXyOjyuTzzc0RgJWgisnf1O3IxfCAbEdxgiIbF2mJ0k0oly7dxaRI+SWH3Zod736Exyba2KotqW8M0wsSmHLABFukxRMfJvaa+tfmfTUrhSQcet3l8K+z414DlqHDFMNpT9VM26Y99g==",
+   "size": 17952,
+   "file": "u-2.0.1-from-2.0.0.bin"
+  }
+ },
+ "history": [
+  {
+   "version": "2.0.1",
+   "notes": [
+    "The version number now shows under the title, so you can see that an update worked.",
+    "The Enemies page counts the ones you haven't met in one line instead of a long list.",
+    "Places with three things to do no longer leave a gap."
+   ]
+  },
+  {
+   "version": "2.0.0",
+   "notes": [
+    "Saltwind is now a Godot game. Everything from the browser version is here, and backups from it load."
+   ]
+  }
+ ]
+}
